@@ -1,0 +1,27 @@
+{
+  "name": "@alsos/caos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "portless",
+    "dev:app": "bun --bun vite --host 0.0.0.0 --port 45104 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "deploy": "bun run build && wrangler deploy"
+  },
+  "portless": {
+    "name": "web.caos",
+    "script": "dev:app",
+    "proxy": true,
+    "appPort": 45104
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.26.0",
+    "@types/bun": "latest",
+    "portless": "0.14.0",
+    "typescript": "7.0.2",
+    "vite": "8.0.0",
+    "wrangler": "4.102.0"
+  }
+}

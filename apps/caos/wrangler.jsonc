@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "caos",
+  "compatibility_date": "2026-12-06",
+  "assets": {
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    { "pattern": "caos.alsos.dev", "custom_domain": true }
+  ]
+}
